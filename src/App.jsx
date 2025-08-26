@@ -8,7 +8,7 @@ function App() {
   useEffect(() => {
     axios
       .get("https://dummyjson.com/products")
-      .then((res) => setProducts(res.data.products))
+      .then((res) => setProducts(res.data.products)) //Estudar esse código dentro de useEffect, cada linha... 
       .catch((err) => console.error(err));
   }, []);
 
