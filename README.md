@@ -1,12 +1,23 @@
-# React + Vite
+# 📦 DummyJSON API Consumer
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Projeto desenvolvido para consumir a **DummyJSON API** e exibir uma lista de produtos.  
+Esse projeto foi criado com o objetivo de praticar **consumo de APIs** usando axios no ReactJS.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Tecnologias utilizadas
+- HTML5
+- TailwindCSS
+- JavaScript
+- axios
+- DummyJSON API ([https://dummyjson.com/](https://dummyjson.com/))
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📌 Funcionalidades
+- Consumir dados da DummyJSON API.
+- Listar produtos dinamicamente na tela.
+- Exibir informações como **nome**, **preço** e **descrição** dos produtos.
+- Estrutura simples e fácil de entender (ideal para estudos).
+
+---
