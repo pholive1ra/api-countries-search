@@ -4,13 +4,13 @@ import axios from "axios";
 
 function App() {
   const [search, setSearch] = useState("");
-  const [products, setProducts] = useState([]);
+  const [countries, setCountries] = useState([]);
 
   const handleSearch = () => {
     axios
-      .get(`https://dummyjson.com/products/search?q=${search}`)
+      .get(`https://restcountries.com/v3.1/name/${search}`)
       .then((res) => {
-        setProducts(res.data.products);
+        setCountries(res.data);
       }) //Estudar esse código
       .catch((err) => {
         console.error("Erro ao buscar país:", err);
@@ -18,13 +18,13 @@ function App() {
   };
 
   return (
-    <div className="p-6 bg-gray-100 min-h-screen">
+    <div className="p-6 bg-gray-400 min-h-screen">
       <h1 className="text-3xl font-bold text-center mb-8">
-        Produtos API Dummyjson
+        Countries Search with API REST Countries
       </h1>
       <div className="text-center">
         <input
-          placeholder="Digite o nome do produto"
+          placeholder="Digite o nome do país"
           value={search}
           onChange={(e) => setSearch(e.target.value)}
           className="w-[200px] rounded-md  m-2 border p-1"
@@ -49,29 +49,32 @@ function App() {
       </div>
 
       <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
-        {products.map(
+        {countries.map(
           (
-            product //Renderizando a lista de produtos da API
+            country //Renderizando a lista de produtos da API
           ) => (
             <div
-              key={product.id}
+              key={country.cca3}
               className="bg-white rounded-lg shadow hover:shadow-lg transition p-4 gap-4 flex flex-col items-center mt-6"
             >
               <img
-                src={product.thumbnail}
-                alt={product.title}
+                src={country.flags.svg}
+                alt={country.name.common}
                 className="w-24 h-24 object-cover rounded mb-4"
               />
               <h2 className="text-center font-semibold text-lg mb-2">
-                {product.title}
+                {country.name.common}
               </h2>
               <p className="text-zinc-400 font-bold text-lg">
-                Disponível: {product.stock}
+                Região: {country.region}
               </p>
-              <p className="text-green-600 font-bold text-lg">
-                ${product.price}
+              <p className="text-zinc-400 font-bold text-lg">
+                Capital:{" "}
+                {country.capital ? country.capital[0] : "Não informado"}
               </p>
-              <Button />
+              <p className="text-zinc-400 font-bold text-lg">
+                População: {country.population}
+              </p>
             </div>
           )
         )}
