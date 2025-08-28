@@ -11,7 +11,7 @@ function App() {
       .get(`https://restcountries.com/v3.1/name/${search}`)
       .then((res) => {
         setCountries(res.data);
-      }) //Estudar esse código
+      }) 
       .catch((err) => {
         console.error("Erro ao buscar país:", err);
       });
