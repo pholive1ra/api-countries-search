@@ -1,23 +1,22 @@
-# 📦 DummyJSON API Consumer
+# Country Search 🌍
 
-Projeto desenvolvido para consumir a **DummyJSON API** e exibir uma lista de produtos.  
-Esse projeto foi criado com o objetivo de praticar **consumo de APIs** usando axios no ReactJS.
-
----
-
-## 🚀 Tecnologias utilizadas
-- HTML5
-- TailwindCSS
-- JavaScript
-- axios
-- DummyJSON API ([https://dummyjson.com/](https://dummyjson.com/))
+Aplicação React para buscar países usando a REST Countries API. O usuário pode digitar o nome de um país e ver informações como bandeira, capital, região e população, entre outras possibilidades.
 
 ---
 
-## 📌 Funcionalidades
-- Consumir dados da DummyJSON API.
-- Listar produtos dinamicamente na tela.
-- Exibir informações como **nome**, **preço** e **descrição** dos produtos.
-- Estrutura simples e fácil de entender (ideal para estudos).
+## 💻 Tecnologias utilizadas
+
+- [ReactJS](https://reactjs.org/)
+- [Axios](https://axios-http.com/)
+- [Tailwind CSS](https://tailwindcss.com/)
+- REST Countries API ([https://restcountries.com/](https://restcountries.com/))
+
+---
+
+## 🚀 Funcionalidades
+
+- Buscar países pelo nome
+- Exibir bandeira, capital, região e população
+- Resetar campo de busca
 
 ---
